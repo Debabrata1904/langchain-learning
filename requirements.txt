@@ -2,6 +2,7 @@
 langchain
 langchain-core
 langchain-classic
+langchain-community
 
 # Google Gemini
 langchain-google-genai
@@ -27,3 +28,6 @@ ipykernel
 
 
 pydantic
+
+# PDF Loader
+pypdf
