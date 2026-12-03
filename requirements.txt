@@ -3,6 +3,7 @@ langchain
 langchain-core
 langchain-classic
 langchain-community
+langchain_experimental
 
 # Google Gemini
 langchain-google-genai

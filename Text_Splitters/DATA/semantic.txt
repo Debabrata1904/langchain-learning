@@ -1,0 +1,16 @@
+Python is a popular programming language.
+Python is widely used in data science and web development.
+It has a simple syntax and a large ecosystem of libraries.
+
+Machine learning is a branch of artificial intelligence.
+It allows computers to learn patterns from data.
+Supervised learning uses labeled training data.
+Unsupervised learning discovers patterns without labeled data.
+
+Deep learning is a subset of machine learning.
+It uses artificial neural networks with multiple layers.
+Deep learning is widely used in image recognition and speech processing.
+
+The solar system consists of the Sun and the objects orbiting it.
+Earth is the third planet from the Sun.
+Jupiter is the largest planet in our solar system.
