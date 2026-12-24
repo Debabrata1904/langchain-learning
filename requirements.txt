@@ -32,3 +32,8 @@ pydantic
 
 # PDF Loader
 pypdf
+tiktoken
+
+# CrommaDB
+chromadb
+langchain-chroma
