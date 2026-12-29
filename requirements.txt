@@ -37,3 +37,6 @@ tiktoken
 # CrommaDB
 chromadb
 langchain-chroma
+
+#Retrieval
+wikipedia
